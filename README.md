@@ -80,4 +80,4 @@ WingmanAI doesn't lock you into a single provider. Pick whichever mode fits your
 
 ## Author
 
-Sarthak Mishra (sarthakmishra.contact@gmail.com)
+Sarthak Mishra
